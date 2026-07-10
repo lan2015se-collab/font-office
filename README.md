@@ -6,7 +6,7 @@
 
 ## 安裝方式
 
-1. 到 [Releases](../../releases/latest) 下載最新的 `font-customizer.zip`
+1. 下載最新的 `font-customizer.zip`
 2. 解壓縮
 3. 開啟 Chrome，網址列輸入 `chrome://extensions`
 4. 右上角開啟「**開發人員模式**」
@@ -74,3 +74,6 @@ FONT=1|SIZE=16|LH=16|LS=0|FW=4|TC=#222222|BC=#ffffff|TCE=0|BCE=0|EN=1
 | 13 | Arial |
 | 14 | Times New Roman |
 | 15 | Courier New |
+
+## Download
+[按我下載](https://bagjvppdforssrhgqkpn.supabase.co/storage/v1/object/sign/illurl-files/86443/0a67918f-2da9-498a-b579-7e3356ab972e.zip?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV80NWI0YzQ0ZC0yNzZjLTQ5NGYtOWU2ZC0xNmM5OTI3ZGZhZDEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbGx1cmwtZmlsZXMvODY0NDMvMGE2NzkxOGYtMmRhOS00OThhLWI1NzktN2UzMzU2YWI5NzJlLnppcCIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3ODM2NTE5OTQsImV4cCI6MTc4MzczODM5NH0.PWuKAT7FLlqvLwv_JNNSAk52VO4Lb--MbzSjP_Mh9WM)
